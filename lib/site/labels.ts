@@ -24,7 +24,9 @@ export type FieldKind =
   /** The last part of a page's address. */
   | "slug"
   /** Title and description for search engines, with a preview of the search result. */
-  | "seo";
+  | "seo"
+  /** A month as "2025-06", picked from lists (see components/admin/editor/MonthField.tsx). */
+  | "month";
 
 export interface FieldSpec {
   key: string;
@@ -42,8 +44,12 @@ export interface FieldSpec {
   /** For groups: the nested object's fields. */
   fields?: FieldSpec[];
   /** What kind of text a text field holds (the right keyboard on phones, checked as such). */
-  input?: "email" | "url" | "tel";
+  input?: "email" | "url" | "tel" | "color" | "analytics";
   placeholder?: string;
+  /** For months: may be left empty (stored as ""), switched on with this text, e.g. "Pågår". */
+  emptyLabel?: string;
+  /** For months: the key of a month field in the same item this one must not be before. */
+  notBefore?: string;
   /** For numbers: the smallest and largest allowed. */
   min?: number;
   max?: number;
@@ -128,7 +134,7 @@ export const sectionFields: Record<SectionType, FieldSpec[]> = {
               { value: "yearsSince", label: "År sedan ett årtal (räknas upp av sig själv)" },
             ],
           },
-          { key: "value", label: "Tal eller årtal", kind: "number", min: 0 },
+          { key: "value", label: "Tal eller årtal", kind: "number", min: 0, max: 1000000000, hint: "Vid ”År sedan ett årtal”: skriv årtalet, till exempel 2005." },
           { key: "countUp", label: "Räkna upp när den syns", kind: "toggle" },
         ],
       },
@@ -335,8 +341,8 @@ export const sectionFields: Record<SectionType, FieldSpec[]> = {
         fields: [
           { key: "name", label: "Namn", kind: "text", recommended: 40 },
           { key: "role", label: "Roll", kind: "text", recommended: 40 },
-          { key: "phone", label: "Telefon", kind: "text" },
-          { key: "email", label: "E-post", kind: "text" },
+          { key: "phone", label: "Telefon", kind: "text", input: "tel" },
+          { key: "email", label: "E-post", kind: "text", input: "email" },
           { key: "image", label: "Bild", kind: "optionalImage", imageUsage: "portrait" },
         ],
       },
@@ -780,7 +786,7 @@ export const rootFields: Record<"navigation" | "footer" | "form" | "servicePage"
     text("siteName", "Hemsidans namn", 60, "Avslutar titeln i webbläsarfliken och i sökresultat, t.ex. ”Om oss | …”."),
     { key: "siteUrl", label: "Hemsidans adress", kind: "text", input: "url", hint: "Används för länkar i sökmotorer och sociala medier." },
     { key: "favicon", label: "Ikon i webbläsarfliken (favicon)", kind: "image", imageUsage: "favicon" },
-    { key: "analyticsId", label: "Google Analytics-ID", kind: "text", placeholder: "G-XXXXXXXXXX", hint: "Lämna tomt för ingen statistik. När det är ifyllt frågar hemsidan besökarna om kakor först." },
+    { key: "analyticsId", label: "Google Analytics-ID", kind: "text", input: "analytics", placeholder: "G-XXXXXXXXXX", hint: "Lämna tomt för ingen statistik. När det är ifyllt frågar hemsidan besökarna om kakor först." },
     group("maintenance", "Underhållsläge", [
       { key: "enabled", label: "Visa underhållssidan i stället för hemsidan", kind: "toggle" },
       text("heading", "Rubrik", 50),

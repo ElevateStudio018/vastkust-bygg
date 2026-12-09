@@ -10,6 +10,7 @@ import { ImagePicker } from "../images/ImagePicker";
 import { IconPicker } from "./IconPicker";
 import { ImageField } from "./ImageField";
 import { HrefField, LinkField } from "./LinkField";
+import { MonthField } from "./MonthField";
 import { NumberField } from "./NumberField";
 import { ParagraphsField } from "./ParagraphsField";
 import { SeoField } from "./SeoField";
@@ -41,6 +42,25 @@ function takenSlugs(draft: SiteData, base: ContentPath): string[] {
   return [];
 }
 
+/** What is wrong with a text field's value, checked as the publish check will (lib/site/schema.ts), or nothing. */
+function textError(spec: FieldSpec, raw: string): string | undefined {
+  const value = raw.trim();
+  if (raw.length > 300) return `Texten är för lång – högst 300 tecken (nu ${raw.length}).`;
+  if (!value) return undefined;
+  switch (spec.input) {
+    case "email":
+      return /^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(value) ? undefined : "Skriv en hel e-postadress, till exempel info@foretag.se.";
+    case "url":
+      return /^https?:\/\/[^\s.]+\.[^\s]+$/.test(value) ? undefined : "Skriv hela adressen med https:// först, till exempel https://www.foretag.se.";
+    case "color":
+      return /^#[0-9a-fA-F]{6}$/.test(value) ? undefined : "Skriv färgen som # och sex tecken, till exempel #E2601A.";
+    case "analytics":
+      return /^G-[A-Z0-9]{4,20}$/.test(value) ? undefined : "Google Analytics-ID ska se ut som G-ABC1234 (stora bokstäver).";
+    default:
+      return undefined;
+  }
+}
+
 /** One field of the content, edited in place; saves itself (see DraftStore). */
 export function FieldEditor({ spec, base, object, draft }: { spec: FieldSpec; base: ContentPath; object: Obj; draft: SiteData }) {
   const { store } = useDraft();
@@ -55,12 +75,19 @@ export function FieldEditor({ spec, base, object, draft }: { spec: FieldSpec; ba
           label={spec.label}
           value={(value as string) ?? ""}
           onChange={set}
+          onBlur={() => {
+            // Addresses and codes never need spaces around them; a space copied along would block publishing.
+            if (spec.input && typeof value === "string" && value.trim() !== value) set(value.trim());
+          }}
           recommended={spec.recommended}
           hint={spec.hint}
+          error={textError(spec, String(value ?? ""))}
           placeholder={spec.placeholder}
-          type={spec.input ?? "text"}
+          type={spec.input === "email" || spec.input === "url" || spec.input === "tel" ? spec.input : "text"}
           inputMode={spec.input === "tel" ? "tel" : spec.input === "email" ? "email" : spec.input === "url" ? "url" : undefined}
           autoCapitalize={spec.input ? "none" : undefined}
+          autoCorrect={spec.input ? "off" : undefined}
+          spellCheck={spec.input ? false : undefined}
         />
       );
     case "textarea":
@@ -109,6 +136,19 @@ export function FieldEditor({ spec, base, object, draft }: { spec: FieldSpec; ba
           hint={spec.hint}
         />
       );
+    case "month": {
+      const month = String(value ?? "");
+      const earliest = spec.notBefore ? String(object[spec.notBefore] ?? "") : "";
+      const warning =
+        !month && spec.emptyLabel === undefined
+          ? "Välj månad och år. Posten syns inte på hemsidan förrän startmånaden är vald."
+          : month && !/^\d{4}-(0[1-9]|1[0-2])$/.test(month)
+            ? `”${month}” är ingen giltig månad. Välj månad och år igen.`
+            : month && earliest && month < earliest
+              ? "Slutmånaden ligger före startmånaden."
+              : undefined;
+      return <MonthField label={spec.label} value={month} onChange={set} hint={spec.hint} emptyLabel={spec.emptyLabel} warning={warning} />;
+    }
     case "icon":
       return <IconPicker label={spec.label} value={value as ContentIcon} onChange={set} hint={spec.hint} />;
     case "select":
@@ -235,7 +275,7 @@ export function CollectionEditor({
   }
 
   return (
-    <fieldset>
+    <fieldset className="min-w-0">
       <legend className={hideLegend ? "sr-only" : "mb-2 text-[14px] font-semibold text-admin-ink"}>
         {spec.label} <span className="font-normal text-admin-muted">({items.length})</span>
       </legend>
@@ -306,7 +346,7 @@ export function CollectionEditor({
           open={pickingImage}
           onClose={() => setPickingImage(false)}
           usage={imageField.imageUsage}
-          title={`Välj bild till ${item.label.toLowerCase()}`}
+          title={item.label.toLowerCase() === "bild" ? `Lägg till en bild i ${spec.label.toLowerCase()}` : `Välj bild till ${item.label.toLowerCase()}`}
           onSelect={(image) => add(image)}
         />
       )}

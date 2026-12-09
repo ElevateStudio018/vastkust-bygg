@@ -2,6 +2,7 @@
 // New sections start hidden, so nothing half-written reaches the site before the owner switches it on.
 import { contentIcons, sectionSchema, type Link, type Section, type SectionType, type SiteImage } from "@/lib/site/schema.ts";
 import { sectionFields, type FieldSpec } from "@/lib/site/labels.ts";
+import { currentMonth } from "./dates";
 
 type Obj = Record<string, unknown>;
 
@@ -44,6 +45,10 @@ export function emptyItem(fields: FieldSpec[], image?: SiteImage): Obj {
       case "toggle":
         item[field.key] = false;
         break;
+      case "month":
+        // A new assignment starts this month and is ongoing until told otherwise, so it shows on the timeline at once.
+        item[field.key] = field.emptyLabel !== undefined ? "" : currentMonth();
+        break;
       case "collection":
         item[field.key] = { order: [], items: {} };
         break;
@@ -67,6 +72,8 @@ export function needsImage(type: SectionType): boolean {
 export function newSection(type: SectionType, image?: SiteImage): Section {
   const content = emptyItem(sectionFields[type], image);
   if (type === "map") content.zoom = 11;
+  // Kept in the content for older sites but not edited anywhere; it must still be there.
+  if (type === "services") content.cardLinkPrefix = "";
   return sectionSchema.parse({ type, hidden: true, anchor: "", label: "", ...content });
 }
 
