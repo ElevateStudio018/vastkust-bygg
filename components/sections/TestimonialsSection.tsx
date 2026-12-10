@@ -3,6 +3,7 @@ import { Eyebrow, Stars } from "../vk/parts";
 import { Icon } from "../Icon";
 import { ReviewSlider } from "../vk/ReviewSlider";
 import { SourceLogo } from "../vk/SourceLogo";
+import { ReviewStatus } from "../vk/ReviewStatus";
 import { list } from "@/lib/site/collection.ts";
 import { getFetchedReviews, reviewMonth, type ReviewSource } from "@/lib/site/reviews.ts";
 import type { SiteData } from "@/lib/site/schema.ts";
@@ -71,9 +72,20 @@ function fetchedReviews(): { reviews: Review[]; sources: ReviewSource[] } | null
   };
 }
 
-/** The reviews the site shows: the fetched ones, or else the given ones (typed into the admin). */
+const plain = (value: string) => value.toLowerCase().replace(/[^a-z0-9åäöéü]+/g, "");
+
+/** An admin review copied from one that is also fetched (same name, same words): shown once, as the fetched one. */
+function isCopy(own: Review, fetched: Review[]): boolean {
+  const name = plain(own.name);
+  const start = plain(own.quote).slice(0, 40);
+  return fetched.some((r) => plain(r.name) === name && (!start || plain(r.quote).includes(start)));
+}
+
+/** The reviews the site shows: the ones typed into the admin first, then the ones fetched from Google and ServiceFinder. */
 export function shownReviews(own: Review[]): { reviews: Review[]; sources: ReviewSource[] } {
-  return fetchedReviews() ?? { reviews: own, sources: [] };
+  const fetched = fetchedReviews();
+  if (!fetched) return { reviews: own, sources: [] };
+  return { sources: fetched.sources, reviews: [...own.filter((r) => !isCopy(r, fetched.reviews)), ...fetched.reviews] };
 }
 
 const score = (n: number) => n.toLocaleString("sv-SE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -124,6 +136,7 @@ export function Reviews({ eyebrow, heading, text, reviews: own, site, tint = tru
             </li>
           ))}
         </ReviewSlider>
+        {sources.length > 0 && <ReviewStatus />}
       </div>
     </section>
   );

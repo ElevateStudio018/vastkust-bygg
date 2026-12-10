@@ -432,3 +432,6 @@
 .vk .cert-logos { flex-wrap: wrap; height: auto; min-height: 84px; }
 @media (max-width: 1000px) { .vk .certs { grid-template-columns: 1fr; } }
 
+.vk .rev-status { margin: 1.25rem 0 0; font-size: .875rem; color: var(--muted, #6b6b6b); display: flex; gap: .5rem; align-items: baseline; }
+.vk .rev-status::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: #2fb36b; flex: none; transform: translateY(-1px); }
+.vk .src-cards + .rev-status { margin: 0 0 1.5rem; }

@@ -51,3 +51,10 @@ export function reviewMonth(date: string): string {
   const parsed = new Date(`${date}T12:00:00Z`);
   return Number.isNaN(parsed.getTime()) ? "" : parsed.toLocaleDateString("sv-SE", { month: "short", year: "numeric" }).replace(".", "");
 }
+
+/**
+ * When the reviews are fetched: the scheduled builds in .github/workflows/deploy-pages.yml (cron "23 *\/6 * * *").
+ * Keep the two in step.
+ */
+export const REVIEW_CHECK_HOURS_UTC = [0, 6, 12, 18];
+export const REVIEW_CHECK_MINUTE = 23;

@@ -1,6 +1,7 @@
 import { HeroCrumbs } from "../sections/PageHeroSection";
 import { ReviewCard, shownReviews } from "../sections/TestimonialsSection";
 import { SourceLogo } from "../vk/SourceLogo";
+import { ReviewStatus } from "../vk/ReviewStatus";
 import { Btn, CallBtn, Eyebrow, Stars } from "../vk/parts";
 import { list } from "@/lib/site/collection.ts";
 import { focusStyle, imageProps } from "@/lib/site/images.ts";
@@ -8,14 +9,22 @@ import { QUOTE_HREF } from "@/lib/site/links.ts";
 import { homePage } from "@/lib/site/pages.ts";
 import type { SiteData } from "@/lib/site/schema.ts";
 
-/** The reviews typed into the admin: those of the first reviews section on the site, shown if none were fetched. */
+/** The reviews typed into the admin, from every reviews section on the site, each once. */
 function ownReviews(site: SiteData) {
+  const seen = new Set<string>();
+  const reviews = [];
   for (const page of list(site.pages)) {
     for (const section of list(page.sections)) {
-      if (section.type === "testimonials" && !section.hidden) return list(section.items);
+      if (section.type !== "testimonials" || section.hidden) continue;
+      for (const review of list(section.items)) {
+        const key = `${review.name}|${review.quote}`.toLowerCase();
+        if (seen.has(key)) continue;
+        seen.add(key);
+        reviews.push(review);
+      }
     }
   }
-  return [];
+  return reviews;
 }
 
 const score = (n: number) => n.toLocaleString("sv-SE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -65,6 +74,7 @@ export function ReviewsPageView({ site }: { site: SiteData }) {
               ))}
             </ul>
           )}
+          {sources.length > 0 && <ReviewStatus />}
           <ul className="revs revs-all">
             {reviews.map((review) => (
               <li key={review.id}>
