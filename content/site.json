@@ -1203,9 +1203,9 @@
               "hidden": false,
               "anchor": "",
               "label": "",
-              "eyebrow": "Bygg och renovering · Göteborg med omnejd",
-              "heading": "Kompetens, noggrannhet och tydlighet",
-              "text": "Badrum, kök, renoveringar och nybyggnation – vi är med er hela vägen, från idé till färdigt projekt.",
+              "eyebrow": "Kompetens · noggrannhet · tydlighet",
+              "heading": "Badrum, kök och renovering i Göteborg",
+              "text": "Behöriga våtrumsbyggare. Vi tar hand om hela projektet, från idé till färdigt resultat.",
               "image": {
                 "src": "/photos/kok-efter-1.webp",
                 "variants": [
@@ -1240,7 +1240,7 @@
               "anchor": "tjanster",
               "label": "",
               "eyebrow": "Våra tjänster",
-              "heading": "Erfaret byggföretag för alla dina behov",
+              "heading": "Det här gör vi",
               "link": {
                 "label": "Alla projekt",
                 "href": "/projekt"
@@ -1362,7 +1362,7 @@
               "label": "",
               "eyebrow": "Badrum",
               "heading": "Behörig våtrumsbyggare",
-              "text": "Vi har gått utbildning hos Byggkeramikrådet och arbetar efter branschreglerna BBV. Efter avslutad entreprenad lämnar vi ett Kvalitetsdokument till dig som beställare.",
+              "text": "Utbildade hos Byggkeramikrådet. Vi följer branschreglerna BBV, och du får ett kvalitetsdokument när jobbet är klart.",
               "chips": {
                 "order": [
                   "i1",
@@ -1805,7 +1805,7 @@
               "label": "",
               "eyebrow": "Kontakt",
               "heading": "Kontakta oss",
-              "text": "Få en skräddarsydd offert för ditt byggprojekt. Hör av dig så återkommer vi – vill du hellre ringa går det lika bra.",
+              "text": "Berätta vad du vill göra, så återkommer vi med en offert. Du kan också ringa oss direkt.",
               "phoneLabel": "Telefon",
               "emailLabel": "E-post",
               "addressLabel": "Område",

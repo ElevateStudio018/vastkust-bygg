@@ -446,3 +446,20 @@
 .vk .hero-home .btns { gap: 10px; margin-top: 24px; }
 .vk .hero-home .btns .btn { flex: 1 1 100%; min-height: 52px; font-size: 16px; }
 }
+
+/* Start page on phones: less to read. Two smaller service tiles per row, the extra boxes and chips left out (they are on
+   the service pages), four project photos, and the contact details down to phone and e-mail (the rest is in the footer). */
+@media (max-width: 680px) {
+.vk:has(.hero-home) .tiles { grid-template-columns: 1fr 1fr; gap: 10px; }
+.vk:has(.hero-home) .tile > a { min-height: 190px; }
+.vk:has(.hero-home) .tile-list, .vk:has(.hero-home) .tile-cta { display: none; }
+.vk:has(.hero-home) .tile-text { padding: 14px; }
+.vk:has(.hero-home) .tile-text b { font-size: 14.5px; line-height: 1.25; letter-spacing: -.01em; overflow-wrap: normal; word-break: normal; }
+.vk:has(.hero-home) .tile-text > span { display: none; }
+.vk:has(.hero-home) .tile-go { width: 32px; height: 32px; top: 10px; right: 10px; }
+.vk:has(.hero-home) .feature-box .chips { display: none; }
+.vk:has(.hero-home) .gallery > li:nth-child(n+5) { display: none; }
+.vk:has(.hero-home) .contact .hours-h, .vk:has(.hero-home) .contact .hours, .vk:has(.hero-home) .contact .org,
+.vk:has(.hero-home) .contact .clist > li:nth-child(n+3) { display: none; }
+}
+@media (max-width: 360px) { .vk:has(.hero-home) .tile-text { padding: 12px; } .vk:has(.hero-home) .tile-text b { font-size: 13px; } }
