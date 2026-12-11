@@ -3,7 +3,6 @@ import { Eyebrow, Stars } from "../vk/parts";
 import { Icon } from "../Icon";
 import { ReviewSlider } from "../vk/ReviewSlider";
 import { SourceLogo } from "../vk/SourceLogo";
-import { ReviewStatus } from "../vk/ReviewStatus";
 import { list } from "@/lib/site/collection.ts";
 import { getFetchedReviews, reviewMonth, type ReviewSource } from "@/lib/site/reviews.ts";
 import type { SiteData } from "@/lib/site/schema.ts";
@@ -136,7 +135,6 @@ export function Reviews({ eyebrow, heading, text, reviews: own, site, tint = tru
             </li>
           ))}
         </ReviewSlider>
-        {sources.length > 0 && <ReviewStatus />}
       </div>
     </section>
   );

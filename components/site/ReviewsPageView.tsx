@@ -1,7 +1,6 @@
 import { HeroCrumbs } from "../sections/PageHeroSection";
 import { ReviewCard, shownReviews } from "../sections/TestimonialsSection";
 import { SourceLogo } from "../vk/SourceLogo";
-import { ReviewStatus } from "../vk/ReviewStatus";
 import { Btn, CallBtn, Eyebrow, Stars } from "../vk/parts";
 import { list } from "@/lib/site/collection.ts";
 import { focusStyle, imageProps } from "@/lib/site/images.ts";
@@ -74,7 +73,6 @@ export function ReviewsPageView({ site }: { site: SiteData }) {
               ))}
             </ul>
           )}
-          {sources.length > 0 && <ReviewStatus />}
           <ul className="revs revs-all">
             {reviews.map((review) => (
               <li key={review.id}>

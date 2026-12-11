@@ -6,6 +6,7 @@ import { Badge } from "../ui/Badge";
 import { AdminButton } from "../ui/Button";
 import { TextField } from "../ui/Field";
 import { FieldList } from "./FieldEditor";
+import { ReviewStatus } from "@/components/vk/ReviewStatus";
 import { useDraft } from "@/contexts/admin/AdminDataContext";
 import { list } from "@/lib/site/collection.ts";
 import { sectionFields, sectionTypeLabels } from "@/lib/site/labels.ts";
@@ -95,6 +96,12 @@ export function SectionCard({
 
       {open && (
         <div id={bodyId} className="admin-fade border-t border-admin-line px-4 pb-5 pt-5 sm:px-5">
+          {section.type === "testimonials" && (
+            <div className="mb-5 rounded-xl bg-emerald-50 px-4 py-3 text-[14px] leading-relaxed text-emerald-900 ring-1 ring-emerald-200">
+              <ReviewStatus className="" />
+              <p className="mt-1 text-emerald-800/80">Omdömena från Google och ServiceFinder visas automatiskt på hemsidan. Här lägger du till egna omdömen.</p>
+            </div>
+          )}
           <FieldList fields={sectionFields[section.type]} base={base} object={section as unknown as Obj} draft={draft} />
 
           <details className="group mt-6 border-t border-admin-line pt-2">
