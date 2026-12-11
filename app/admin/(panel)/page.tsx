@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowUpRight, Globe, Images, Inbox, PanelsTopLeft } from "lucide-react";
+import { ArrowUpRight, Globe, Images, Inbox, PanelsTopLeft, Star } from "lucide-react";
 import { PageHeader } from "@/components/admin/PageHeader";
 import { PublishBar } from "@/components/admin/PublishBar";
 import { Onboarding } from "@/components/admin/dashboard/Onboarding";
@@ -15,6 +15,8 @@ import { useAuth } from "@/contexts/admin/AuthContext";
 import { useDraft } from "@/contexts/admin/AdminDataContext";
 import { contentHistory, type ContentCommit } from "@/lib/admin/github";
 import { formatRelative } from "@/lib/admin/dates";
+import { ReviewStatus } from "@/components/vk/ReviewStatus";
+import { getFetchedReviews } from "@/lib/site/reviews.ts";
 
 function greeting(): string {
   const hour = Number(new Date().toLocaleTimeString("sv-SE", { hour: "2-digit", timeZone: "Europe/Stockholm" }));
@@ -34,6 +36,7 @@ export default function DashboardPage() {
 
   const name = profile?.fullName && profile.fullName !== "Admin" ? profile.fullName.split(" ")[0] : "";
   const email = draft?.company.email;
+  const { sources } = getFetchedReviews();
 
   return (
     <>
@@ -103,6 +106,24 @@ export default function DashboardPage() {
           <Link href="/admin/bilder" className={buttonClasses("secondary", "sm", "mt-4")}>
             <Images aria-hidden="true" className="h-4 w-4" /> Till bilderna
           </Link>
+        </Card>
+
+        <Card className="md:col-span-3">
+          <CardHeader title="Omdömen" />
+          <div className="flex items-start gap-3 text-[14px] leading-relaxed text-admin-ink">
+            <Star aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-admin" />
+            <ReviewStatus className="" />
+          </div>
+          {sources.length > 0 && (
+            <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-1 pl-8 text-[14px] text-admin-muted">
+              {sources.map((source) => (
+                <li key={source.id}>
+                  {source.name}: {source.rating.toLocaleString("sv-SE")} av 5, {source.count} omdömen
+                </li>
+              ))}
+            </ul>
+          )}
+          <p className="mt-3 pl-8 text-[13px] leading-relaxed text-admin-muted">Egna omdömen lägger du in under Hemsidan, i sektionen Omdömen.</p>
         </Card>
       </div>
     </>

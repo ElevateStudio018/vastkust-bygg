@@ -34,7 +34,7 @@ function when(date: Date, now: number): string {
   return `${day} kl. ${time}`;
 }
 
-export function ReviewStatus() {
+export function ReviewStatus({ className = "rev-status" }: { className?: string } = {}) {
   const [now, setNow] = useState<number | null>(null);
   useEffect(() => {
     setNow(Date.now());
@@ -43,11 +43,11 @@ export function ReviewStatus() {
   }, []);
 
   if (now === null) {
-    return <p className="rev-status">Nya omdömen från Google och ServiceFinder läggs in automatiskt, fyra gånger om dygnet.</p>;
+    return <p className={className}>Nya omdömen från Google och ServiceFinder läggs in automatiskt, fyra gånger om dygnet.</p>;
   }
   const { last, next } = slots(now);
   return (
-    <p className="rev-status">
+    <p className={className}>
       {`Alla senaste omdömen från Google och ServiceFinder lades in ${when(last, now)}. Nästa automatiska sökning efter nya omdömen: ${when(next, now)}.`}
     </p>
   );
