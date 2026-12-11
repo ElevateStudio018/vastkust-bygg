@@ -8,7 +8,7 @@ import { describePath } from "./changes.ts";
 import { sectionTypeLabels } from "./labels.ts";
 import { PRICES, priceLabels, type PriceKey } from "./pricing.ts";
 import { list } from "./collection.ts";
-import { RESERVED_SLUGS } from "./pages.ts";
+import { BUILT_IN_PAGES, RESERVED_SLUGS } from "./pages.ts";
 
 // ---------------------------------------------------------------------------------------------------------------------
 // The format
@@ -327,9 +327,9 @@ function placed(order: string[], id: string, place: "first" | "last" | "after", 
   return [...without.slice(0, index + 1), id, ...without.slice(index + 1)];
 }
 
-/** Internal links that lead nowhere: a page, service or start-page section that does not exist. */
+/** Internal links that lead nowhere: a page, service or start-page section that does not exist (built-in pages such as /omdomen do). */
 export function brokenLinks(site: SiteData): { path: ContentPath; href: string }[] {
-  const pages = new Set(list(site.pages).map((page) => page.slug));
+  const pages = new Set([...list(site.pages).map((page) => page.slug), ...BUILT_IN_PAGES.map((page) => page.slug)]);
   const services = new Set(list(site.services).map((service) => service.slug));
   const home = list(site.pages).find((page) => page.slug === "");
   const homeAnchors = new Set(home ? list(home.sections).map((section) => section.anchor).filter(Boolean) : []);

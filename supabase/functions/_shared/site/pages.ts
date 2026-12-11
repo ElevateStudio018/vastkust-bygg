@@ -5,6 +5,9 @@ import type { Page, SiteData } from "./schema.ts";
 /** Addresses the site itself uses, which a page of its own can never take. */
 export const RESERVED_SLUGS = ["admin", "forslag", "tjanster", "omdomen", "photos", "fonts", "cw", "_next", "404", "icon.png", "robots.txt", "sitemap.xml"];
 
+/** Pages the site builds by itself, not edited as pages in the admin, that a menu or a button can still link to. */
+export const BUILT_IN_PAGES = [{ slug: "omdomen", title: "Omdömen" }];
+
 export function homePage(site: SiteData): Page & { id: string } {
   const home = list(site.pages).find((page) => page.slug === "");
   if (!home) throw new Error("The content has no start page");

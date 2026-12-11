@@ -5,6 +5,7 @@ import { useEffect, useId, useMemo, useState } from "react";
 import { TextField, controlClasses } from "../ui/Field";
 import { list } from "@/lib/site/collection.ts";
 import { sectionTypeLabels } from "@/lib/site/labels.ts";
+import { BUILT_IN_PAGES } from "@/lib/site/pages.ts";
 import type { Link, SiteData } from "@/lib/site/schema.ts";
 
 const CUSTOM = "__custom";
@@ -22,6 +23,8 @@ export function linkTargets(draft: SiteData): Target[] {
   for (const page of list(draft.pages)) {
     targets.push({ value: page.slug ? `/${page.slug}` : "/", label: page.slug ? page.title : "Startsidan", group: "Sidor" });
   }
+  // Omdömen is built from the reviews by the site itself, so it is not in the page list, but menus may link to it
+  for (const page of BUILT_IN_PAGES) targets.push({ value: `/${page.slug}`, label: page.title, group: "Sidor" });
   const home = list(draft.pages).find((page) => page.slug === "");
   if (home) {
     for (const section of list(home.sections)) {
