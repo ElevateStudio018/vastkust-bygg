@@ -1286,7 +1286,7 @@
             },
             "om-oss": {
               "type": "about",
-              "hidden": false,
+              "hidden": true,
               "anchor": "",
               "label": "",
               "eyebrow": "Om Västkust Bygg",
@@ -1668,7 +1668,7 @@
             },
             "varfor": {
               "type": "values",
-              "hidden": false,
+              "hidden": true,
               "anchor": "",
               "label": "",
               "eyebrow": "Varför arbeta med oss",
@@ -1701,7 +1701,7 @@
             },
             "process": {
               "type": "process",
-              "hidden": false,
+              "hidden": true,
               "anchor": "sa-gar-det-till",
               "label": "",
               "eyebrow": "Så går det till",
@@ -1815,7 +1815,7 @@
             },
             "fragor": {
               "type": "faq",
-              "hidden": false,
+              "hidden": true,
               "anchor": "fragor",
               "label": "",
               "eyebrow": "Vanliga frågor",
