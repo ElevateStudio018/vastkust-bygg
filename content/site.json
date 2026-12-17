@@ -1057,27 +1057,24 @@
         "text": "Samma kök, före och efter. Det gamla köket revs ut och ersattes med nytt från golv till tak.",
         "href": "/projekt-kok",
         "image": {
-          "src": "/photos/kok-efter-1.webp",
+          "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/1024.webp",
           "variants": [
             {
               "width": 480,
-              "src": "/photos/kok-efter-1-480.webp"
+              "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/480.webp"
             },
             {
               "width": 800,
-              "src": "/photos/kok-efter-1-800.webp"
+              "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/800.webp"
             },
             {
-              "width": 1200,
-              "src": "/photos/kok-efter-1-1200.webp"
-            },
-            {
-              "width": 1800,
-              "src": "/photos/kok-efter-1.webp"
+              "width": 1024,
+              "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/1024.webp"
             }
           ],
-          "alt": "Det nya köket med ljusa trästommar, massiv bänkskiva och inbyggda vitvaror",
-          "focus": "50% 55%"
+          "alt": "bild på köket efter renovering",
+          "focus": "50% 50%",
+          "imageId": "cf4ba652-fa29-41a3-a0d3-7003f6aa3739"
         }
       },
       "kontor": {
