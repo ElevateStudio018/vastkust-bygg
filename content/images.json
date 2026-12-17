@@ -1,5 +1,34 @@
 [
   {
+    "id": "3feba3d3-b712-4532-8a28-21a5ffa9d194",
+    "storage_path": "3feba3d3-b712-4532-8a28-21a5ffa9d194",
+    "usage_key": "photo",
+    "file_name": "IMG_679811.jpg",
+    "alt_text": "Köksö med bänkskiva av Carrera marmor",
+    "focal_point": {
+      "x": 50,
+      "y": 50
+    },
+    "width": 1024,
+    "height": 768,
+    "variants": [
+      {
+        "width": 480,
+        "path": "3feba3d3-b712-4532-8a28-21a5ffa9d194/480.webp"
+      },
+      {
+        "width": 800,
+        "path": "3feba3d3-b712-4532-8a28-21a5ffa9d194/800.webp"
+      },
+      {
+        "width": 1024,
+        "path": "3feba3d3-b712-4532-8a28-21a5ffa9d194/1024.webp"
+      }
+    ],
+    "byte_size": 115674,
+    "created_at": "2026-12-17T22:46:03.012Z"
+  },
+  {
     "id": "0ab2c9be-dffc-45be-9557-9af8e66d9575",
     "storage_path": "0ab2c9be-dffc-45be-9557-9af8e66d9575",
     "usage_key": "photo",
