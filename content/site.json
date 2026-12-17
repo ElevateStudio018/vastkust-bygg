@@ -1210,27 +1210,24 @@
               "heading": "Badrum, kök och renovering i Göteborg",
               "text": "Behöriga våtrumsbyggare. Vi tar hand om hela projektet, från idé till färdigt resultat.",
               "image": {
-                "src": "/photos/kok-efter-1.webp",
+                "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/1024.webp",
                 "variants": [
                   {
                     "width": 480,
-                    "src": "/photos/kok-efter-1-480.webp"
+                    "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/480.webp"
                   },
                   {
                     "width": 800,
-                    "src": "/photos/kok-efter-1-800.webp"
+                    "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/800.webp"
                   },
                   {
-                    "width": 1200,
-                    "src": "/photos/kok-efter-1-1200.webp"
-                  },
-                  {
-                    "width": 1800,
-                    "src": "/photos/kok-efter-1.webp"
+                    "width": 1024,
+                    "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/1024.webp"
                   }
                 ],
-                "alt": "Det nya köket med ljusa trästommar, massiv bänkskiva och inbyggda vitvaror",
-                "focus": "50% 62%"
+                "alt": "kök med gröna luckor och guldfärgade beslag med en bänkskiva av Carrera marmor",
+                "focus": "50% 50%",
+                "imageId": "0ab2c9be-dffc-45be-9557-9af8e66d9575"
               },
               "button": {
                 "label": "Begär offert",
