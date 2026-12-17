@@ -66,10 +66,10 @@
     "foundedYear": 2023,
     "employees": 0,
     "city": "Göteborg",
-    "serviceArea": "Göteborg, Mölndal, Partille, Härryda, Lerum, Kungälv och Ale",
+    "serviceArea": "Göteborg, Mölndal, Partille, Askim, Kungsbacka, Härryda, Lerum, Kungälv och Ale",
     "address": {
-      "street": "",
-      "postalCode": "",
+      "street": "Kullaviks Kvarnfallsväg 11",
+      "postalCode": "42933",
       "city": "Göteborg",
       "country": "SE",
       "geo": {
@@ -93,7 +93,7 @@
       "order": [
         "projekt",
         "certifikat",
-        "om-oss",
+        "lank",
         "kontakt"
       ],
       "items": {
@@ -105,13 +105,13 @@
           "label": "Certifikat",
           "href": "/certifikat"
         },
-        "om-oss": {
-          "label": "Om oss",
-          "href": "/om-oss"
-        },
         "kontakt": {
           "label": "Kontakt",
           "href": "/kontakt"
+        },
+        "lank": {
+          "label": "Omdömen",
+          "href": "/omdomen"
         }
       }
     },
@@ -120,6 +120,7 @@
         "hem",
         "tjanster",
         "projekt",
+        "rad",
         "certifikat",
         "om-oss",
         "kontakt"
@@ -153,6 +154,11 @@
         "kontakt": {
           "label": "Kontakt",
           "href": "/kontakt",
+          "kind": "link"
+        },
+        "rad": {
+          "label": "Omdömen",
+          "href": "/omdomen",
           "kind": "link"
         }
       }
@@ -1113,8 +1119,8 @@
       "vatrum": {
         "name": "Våtrumsbehörighet",
         "issuer": "Byggkeramikrådet",
-        "validUntil": "",
         "description": "Vi har gått utbildning hos Byggkeramikrådet och är behöriga att arbeta efter deras branschregler, BBV. Efter avslutad entreprenad lämnar vi ett Kvalitetsdokument till dig som beställare.",
+        "validUntil": "",
         "image": {
           "src": "/photos/badge-vatrum.png",
           "variants": [],
@@ -1124,8 +1130,8 @@
       "id06": {
         "name": "ID06",
         "issuer": "ID06",
-        "validUntil": "",
         "description": "Vi nyttjar ID06 mjukvarusystem och IT-lösningar som hjälper oss att effektivisera den dagliga verksamheten. Till exempel används ID06 för närvaroregistrering av personer på arbetsplatsens personalliggare, digitalisering av arbetares utbildningsbevis och inpasserings- och låsfunktioner i lokala system.\n\nMed ID06 kan våra kunder enkelt identifiera personer på arbetsplatsen och koppla varje person till ett företag, på ett säkert sätt.\n\nID06 främsta uppdrag och mål är att främja sund konkurrens och säkra arbetsplatser. Effekten av målbilden blir att vi med ID06 är med och skapar ett socialt hållbart samhälle, där vi också motverkar svartarbete, ekonomisk brottslighet och annan kriminalitet.",
+        "validUntil": "",
         "image": {
           "src": "/photos/badge-id06.png",
           "variants": [],
@@ -1135,15 +1141,15 @@
       "bas": {
         "name": "BAS P och BAS U",
         "issuer": "",
-        "validUntil": "",
         "description": "Bolaget har genomgått byggarbetsmiljösamordnarutbildning för att kunna hantera arbetsmiljöfrågor i projekterings- och planeringsfasen (BAS P) och/eller i genomförandefasen (BAS U).",
+        "validUntil": "",
         "image": null
       },
       "forsakring": {
         "name": "Allrisk- och ansvarsförsäkring",
         "issuer": "Länsförsäkringar",
-        "validUntil": "",
         "description": "Bolaget innehar en allrisk- och ansvarsförsäkring via Länsförsäkringar.",
+        "validUntil": "",
         "image": {
           "src": "/photos/badge-lf.png",
           "variants": [],
@@ -1153,8 +1159,8 @@
       "fora": {
         "name": "Kollektivavtalade försäkringar",
         "issuer": "FORA",
-        "validUntil": "",
         "description": "Bolagets anställda omfattas av kollektivavtalade försäkringar via FORA.",
+        "validUntil": "",
         "image": {
           "src": "/photos/badge-fora.png",
           "variants": [],
@@ -1187,13 +1193,13 @@
           "order": [
             "hero",
             "tjanster",
+            "omdomen",
             "om-oss",
             "vatrum",
             "fore-efter",
             "jobb",
             "varfor",
             "process",
-            "omdomen",
             "kontakt",
             "fragor"
           ],
@@ -1291,8 +1297,31 @@
               "label": "",
               "eyebrow": "Om Västkust Bygg",
               "heading": "Ett byggföretag med kompetens",
+              "link": {
+                "label": "Läs mer om oss",
+                "href": "/om-oss"
+              },
               "subheading": "Västkust Bygg & Montage AB är med er hela vägen, från idé till färdigt projekt. Vi erbjuder en helhetslösning där kompetens, noggrannhet och tydlighet är viktiga faktorer för oss. Vår erfarenhet och expertis inom byggbranschen gör oss till det optimala valet för ditt projekt.",
               "text": "Vår unika helhetslösning skiljer oss från konkurrenterna. Genom att integrera kompetens, noggrannhet och tydlighet levererar vi enastående resultat som överträffar förväntningarna. Vårt dedikerade team står redo att ta ansvar och säkerställa att varje projekt blir en framgång.",
+              "image": {
+                "src": "/photos/bad1-2.webp",
+                "variants": [
+                  {
+                    "width": 480,
+                    "src": "/photos/bad1-2-480.webp"
+                  },
+                  {
+                    "width": 800,
+                    "src": "/photos/bad1-2-800.webp"
+                  },
+                  {
+                    "width": 1013,
+                    "src": "/photos/bad1-2.webp"
+                  }
+                ],
+                "alt": "Badrum med upplyst nisch och tvättställ på trä",
+                "focus": "50% 55%"
+              },
               "facts": {
                 "order": [
                   "i1",
@@ -1328,29 +1357,6 @@
                     "value": "Måndag–fredag 08.00–17.00"
                   }
                 }
-              },
-              "link": {
-                "label": "Läs mer om oss",
-                "href": "/om-oss"
-              },
-              "image": {
-                "src": "/photos/bad1-2.webp",
-                "variants": [
-                  {
-                    "width": 480,
-                    "src": "/photos/bad1-2-480.webp"
-                  },
-                  {
-                    "width": 800,
-                    "src": "/photos/bad1-2-800.webp"
-                  },
-                  {
-                    "width": 1013,
-                    "src": "/photos/bad1-2.webp"
-                  }
-                ],
-                "alt": "Badrum med upplyst nisch och tvättställ på trä",
-                "focus": "50% 55%"
               },
               "badgeValue": "5/5",
               "badgeLabel": "i omdömen"
@@ -1411,7 +1417,7 @@
             },
             "fore-efter": {
               "type": "beforeAfter",
-              "hidden": false,
+              "hidden": true,
               "anchor": "",
               "label": "",
               "eyebrow": "Före och efter",
@@ -1514,26 +1520,24 @@
                   },
                   "i2": {
                     "image": {
-                      "src": "/photos/kok-efter-1.webp",
+                      "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/1024.webp",
                       "variants": [
                         {
                           "width": 480,
-                          "src": "/photos/kok-efter-1-480.webp"
+                          "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/480.webp"
                         },
                         {
                           "width": 800,
-                          "src": "/photos/kok-efter-1-800.webp"
+                          "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/800.webp"
                         },
                         {
-                          "width": 1200,
-                          "src": "/photos/kok-efter-1-1200.webp"
-                        },
-                        {
-                          "width": 1800,
-                          "src": "/photos/kok-efter-1.webp"
+                          "width": 1024,
+                          "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/1024.webp"
                         }
                       ],
-                      "alt": "Det nya köket med ljusa trästommar, massiv bänkskiva och inbyggda vitvaror"
+                      "alt": "kök med gröna luckor och guldfärgade beslag med en bänkskiva av Carrera marmor",
+                      "focus": "50% 50%",
+                      "imageId": "0ab2c9be-dffc-45be-9557-9af8e66d9575"
                     },
                     "caption": "Kök från golv till tak"
                   },
@@ -1602,22 +1606,24 @@
                   },
                   "i6": {
                     "image": {
-                      "src": "/photos/kok-detalj.webp",
+                      "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/1024.webp",
                       "variants": [
                         {
                           "width": 480,
-                          "src": "/photos/kok-detalj-480.webp"
+                          "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/480.webp"
                         },
                         {
                           "width": 800,
-                          "src": "/photos/kok-detalj-800.webp"
+                          "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/800.webp"
                         },
                         {
-                          "width": 832,
-                          "src": "/photos/kok-detalj.webp"
+                          "width": 1024,
+                          "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/1024.webp"
                         }
                       ],
-                      "alt": "Detalj av bänkskiva, häll och stänkskydd i marmormönster"
+                      "alt": "Köksö med bänkskiva av Carrera marmor",
+                      "focus": "50% 50%",
+                      "imageId": "3feba3d3-b712-4532-8a28-21a5ffa9d194"
                     },
                     "caption": "Bänkskiva och stänkskydd"
                   },
@@ -1983,49 +1989,49 @@
               },
               "beforeLabel": "Före",
               "before": {
-                "src": "/photos/kok-fore.webp",
+                "src": "/photos/uploads/872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/1365.webp",
                 "variants": [
                   {
                     "width": 480,
-                    "src": "/photos/kok-fore-480.webp"
+                    "src": "/photos/uploads/872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/480.webp"
                   },
                   {
                     "width": 800,
-                    "src": "/photos/kok-fore-800.webp"
+                    "src": "/photos/uploads/872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/800.webp"
                   },
                   {
                     "width": 1200,
-                    "src": "/photos/kok-fore-1200.webp"
+                    "src": "/photos/uploads/872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/1200.webp"
                   },
                   {
-                    "width": 1800,
-                    "src": "/photos/kok-fore.webp"
+                    "width": 1365,
+                    "src": "/photos/uploads/872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/1365.webp"
                   }
                 ],
-                "alt": "Köket före renoveringen med gamla luckor, kakel och korkmatta"
+                "alt": "bild på köket innan renovering",
+                "focus": "50% 50%",
+                "imageId": "872fb92a-750f-4c7c-8ba5-cb2af6d03cb8"
               },
               "afterLabel": "Efter",
               "after": {
-                "src": "/photos/kok-efter-2.webp",
+                "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/1024.webp",
                 "variants": [
                   {
                     "width": 480,
-                    "src": "/photos/kok-efter-2-480.webp"
+                    "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/480.webp"
                   },
                   {
                     "width": 800,
-                    "src": "/photos/kok-efter-2-800.webp"
+                    "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/800.webp"
                   },
                   {
-                    "width": 1200,
-                    "src": "/photos/kok-efter-2-1200.webp"
-                  },
-                  {
-                    "width": 1800,
-                    "src": "/photos/kok-efter-2.webp"
+                    "width": 1024,
+                    "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/1024.webp"
                   }
                 ],
-                "alt": "Det nya köket från andra hållet med fönster och spotlightskena"
+                "alt": "bild på köket efter renovering",
+                "focus": "50% 50%",
+                "imageId": "cf4ba652-fa29-41a3-a0d3-7003f6aa3739"
               }
             },
             "s5": {
@@ -3166,8 +3172,31 @@
               "label": "",
               "eyebrow": "Om Västkust Bygg",
               "heading": "Ett byggföretag med kompetens",
+              "link": {
+                "label": "",
+                "href": "/"
+              },
               "subheading": "Västkust Bygg & Montage AB är med er hela vägen, från idé till färdigt projekt. Vi erbjuder en helhetslösning där kompetens, noggrannhet och tydlighet är viktiga faktorer för oss. Vår erfarenhet och expertis inom byggbranschen gör oss till det optimala valet för ditt projekt.",
               "text": "Vår unika helhetslösning skiljer oss från konkurrenterna. Genom att integrera kompetens, noggrannhet och tydlighet levererar vi enastående resultat som överträffar förväntningarna. Vårt dedikerade team står redo att ta ansvar och säkerställa att varje projekt blir en framgång.\n\nVästkust Bygg & Montage AB:s hantverkare har lång erfarenhet inom byggbranschen, vilket gör oss till en pålitlig partner för ditt projekt. Vi strävar alltid efter att leverera högkvalitativt arbete och nöjda kunder.",
+              "image": {
+                "src": "/photos/bad1-6.webp",
+                "variants": [
+                  {
+                    "width": 480,
+                    "src": "/photos/bad1-6-480.webp"
+                  },
+                  {
+                    "width": 800,
+                    "src": "/photos/bad1-6-800.webp"
+                  },
+                  {
+                    "width": 1013,
+                    "src": "/photos/bad1-6.webp"
+                  }
+                ],
+                "alt": "Badrum renoverat av Västkust Bygg",
+                "focus": "50% 50%"
+              },
               "facts": {
                 "order": [
                   "i1",
@@ -3203,29 +3232,6 @@
                     "value": "Måndag–fredag 08.00–17.00"
                   }
                 }
-              },
-              "link": {
-                "label": "",
-                "href": "/"
-              },
-              "image": {
-                "src": "/photos/bad1-6.webp",
-                "variants": [
-                  {
-                    "width": 480,
-                    "src": "/photos/bad1-6-480.webp"
-                  },
-                  {
-                    "width": 800,
-                    "src": "/photos/bad1-6-800.webp"
-                  },
-                  {
-                    "width": 1013,
-                    "src": "/photos/bad1-6.webp"
-                  }
-                ],
-                "alt": "Badrum renoverat av Västkust Bygg",
-                "focus": "50% 50%"
               },
               "badgeValue": "5/5",
               "badgeLabel": "i omdömen"
