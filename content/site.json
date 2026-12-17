@@ -2591,97 +2591,97 @@
                 "items": {
                   "i1": {
                     "image": {
-                      "src": "/photos/kok-fore.webp",
+                      "src": "/photos/uploads/4732659b-a253-498f-a7a9-3b9f2b3ef691/1365.webp",
                       "variants": [
                         {
                           "width": 480,
-                          "src": "/photos/kok-fore-480.webp"
+                          "src": "/photos/uploads/4732659b-a253-498f-a7a9-3b9f2b3ef691/480.webp"
                         },
                         {
                           "width": 800,
-                          "src": "/photos/kok-fore-800.webp"
+                          "src": "/photos/uploads/4732659b-a253-498f-a7a9-3b9f2b3ef691/800.webp"
                         },
                         {
                           "width": 1200,
-                          "src": "/photos/kok-fore-1200.webp"
+                          "src": "/photos/uploads/4732659b-a253-498f-a7a9-3b9f2b3ef691/1200.webp"
                         },
                         {
-                          "width": 1800,
-                          "src": "/photos/kok-fore.webp"
+                          "width": 1365,
+                          "src": "/photos/uploads/4732659b-a253-498f-a7a9-3b9f2b3ef691/1365.webp"
                         }
                       ],
-                      "alt": "Köket före renoveringen med gamla luckor, kakel och korkmatta"
+                      "alt": "gammalt kök från 1970talet",
+                      "focus": "50% 50%",
+                      "imageId": "4732659b-a253-498f-a7a9-3b9f2b3ef691"
                     },
                     "caption": "Före"
                   },
                   "i2": {
                     "image": {
-                      "src": "/photos/kok-efter-1.webp",
+                      "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/1024.webp",
                       "variants": [
                         {
                           "width": 480,
-                          "src": "/photos/kok-efter-1-480.webp"
+                          "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/480.webp"
                         },
                         {
                           "width": 800,
-                          "src": "/photos/kok-efter-1-800.webp"
+                          "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/800.webp"
                         },
                         {
-                          "width": 1200,
-                          "src": "/photos/kok-efter-1-1200.webp"
-                        },
-                        {
-                          "width": 1800,
-                          "src": "/photos/kok-efter-1.webp"
+                          "width": 1024,
+                          "src": "/photos/uploads/cf4ba652-fa29-41a3-a0d3-7003f6aa3739/1024.webp"
                         }
                       ],
-                      "alt": "Det nya köket med ljusa trästommar, massiv bänkskiva och inbyggda vitvaror"
+                      "alt": "bild på köket efter renovering",
+                      "focus": "50% 50%",
+                      "imageId": "cf4ba652-fa29-41a3-a0d3-7003f6aa3739"
                     },
                     "caption": ""
                   },
                   "i3": {
                     "image": {
-                      "src": "/photos/kok-efter-2.webp",
+                      "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/1024.webp",
                       "variants": [
                         {
                           "width": 480,
-                          "src": "/photos/kok-efter-2-480.webp"
+                          "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/480.webp"
                         },
                         {
                           "width": 800,
-                          "src": "/photos/kok-efter-2-800.webp"
+                          "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/800.webp"
                         },
                         {
-                          "width": 1200,
-                          "src": "/photos/kok-efter-2-1200.webp"
-                        },
-                        {
-                          "width": 1800,
-                          "src": "/photos/kok-efter-2.webp"
+                          "width": 1024,
+                          "src": "/photos/uploads/0ab2c9be-dffc-45be-9557-9af8e66d9575/1024.webp"
                         }
                       ],
-                      "alt": "Det nya köket från andra hållet med fönster och spotlightskena"
+                      "alt": "kök med gröna luckor och guldfärgade beslag med en bänkskiva av Carrera marmor",
+                      "focus": "50% 50%",
+                      "imageId": "0ab2c9be-dffc-45be-9557-9af8e66d9575"
                     },
                     "caption": ""
                   },
                   "i4": {
                     "image": {
-                      "src": "/photos/kok-detalj.webp",
+                      "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/1024.webp",
                       "variants": [
                         {
                           "width": 480,
-                          "src": "/photos/kok-detalj-480.webp"
+                          "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/480.webp"
                         },
                         {
                           "width": 800,
-                          "src": "/photos/kok-detalj-800.webp"
+                          "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/800.webp"
                         },
                         {
-                          "width": 832,
-                          "src": "/photos/kok-detalj.webp"
+                          "width": 1024,
+                          "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/1024.webp"
                         }
                       ],
-                      "alt": "Detalj av bänkskiva, häll och stänkskydd i marmormönster"
+                      "alt": "Köksö med bänkskiva av Carrera marmor",
+                      "focus": "50% 50%",
+                      "imageId": "3feba3d3-b712-4532-8a28-21a5ffa9d194"
                     },
                     "caption": ""
                   }
