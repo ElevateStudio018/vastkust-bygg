@@ -1,5 +1,38 @@
 [
   {
+    "id": "4732659b-a253-498f-a7a9-3b9f2b3ef691",
+    "storage_path": "4732659b-a253-498f-a7a9-3b9f2b3ef691",
+    "usage_key": "photo",
+    "file_name": "Designer (4).png",
+    "alt_text": "gammalt kök från 1970talet",
+    "focal_point": {
+      "x": 50,
+      "y": 50
+    },
+    "width": 1365,
+    "height": 1024,
+    "variants": [
+      {
+        "width": 480,
+        "path": "4732659b-a253-498f-a7a9-3b9f2b3ef691/480.webp"
+      },
+      {
+        "width": 800,
+        "path": "4732659b-a253-498f-a7a9-3b9f2b3ef691/800.webp"
+      },
+      {
+        "width": 1200,
+        "path": "4732659b-a253-498f-a7a9-3b9f2b3ef691/1200.webp"
+      },
+      {
+        "width": 1365,
+        "path": "4732659b-a253-498f-a7a9-3b9f2b3ef691/1365.webp"
+      }
+    ],
+    "byte_size": 341354,
+    "created_at": "2026-12-17T23:11:14.155Z"
+  },
+  {
     "id": "cf4ba652-fa29-41a3-a0d3-7003f6aa3739",
     "storage_path": "cf4ba652-fa29-41a3-a0d3-7003f6aa3739",
     "usage_key": "photo",
