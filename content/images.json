@@ -1,5 +1,38 @@
 [
   {
+    "id": "872fb92a-750f-4c7c-8ba5-cb2af6d03cb8",
+    "storage_path": "872fb92a-750f-4c7c-8ba5-cb2af6d03cb8",
+    "usage_key": "photo",
+    "file_name": "Designer (3).png",
+    "alt_text": "bild på köket innan renovering",
+    "focal_point": {
+      "x": 50,
+      "y": 50
+    },
+    "width": 1365,
+    "height": 1024,
+    "variants": [
+      {
+        "width": 480,
+        "path": "872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/480.webp"
+      },
+      {
+        "width": 800,
+        "path": "872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/800.webp"
+      },
+      {
+        "width": 1200,
+        "path": "872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/1200.webp"
+      },
+      {
+        "width": 1365,
+        "path": "872fb92a-750f-4c7c-8ba5-cb2af6d03cb8/1365.webp"
+      }
+    ],
+    "byte_size": 290768,
+    "created_at": "2026-12-17T22:55:58.407Z"
+  },
+  {
     "id": "3feba3d3-b712-4532-8a28-21a5ffa9d194",
     "storage_path": "3feba3d3-b712-4532-8a28-21a5ffa9d194",
     "usage_key": "photo",
