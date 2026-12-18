@@ -684,22 +684,24 @@
             },
             "i4": {
               "image": {
-                "src": "/photos/kok-detalj.webp",
+                "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/1024.webp",
                 "variants": [
                   {
                     "width": 480,
-                    "src": "/photos/kok-detalj-480.webp"
+                    "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/480.webp"
                   },
                   {
                     "width": 800,
-                    "src": "/photos/kok-detalj-800.webp"
+                    "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/800.webp"
                   },
                   {
-                    "width": 832,
-                    "src": "/photos/kok-detalj.webp"
+                    "width": 1024,
+                    "src": "/photos/uploads/3feba3d3-b712-4532-8a28-21a5ffa9d194/1024.webp"
                   }
                 ],
-                "alt": "Detalj av bänkskiva, häll och stänkskydd i marmormönster"
+                "alt": "Köksö med bänkskiva av Carrera marmor",
+                "focus": "50% 50%",
+                "imageId": "3feba3d3-b712-4532-8a28-21a5ffa9d194"
               },
               "caption": ""
             }
