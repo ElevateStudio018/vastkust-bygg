@@ -96,6 +96,12 @@ export const sectionFields: Record<SectionType, FieldSpec[]> = {
     { key: "heading", label: "Rubrik", kind: "text", recommended: 50, hint: "Syns stort över bilden – håll den kort." },
     intro("text", "Text under rubriken", 140),
     link("button", "Knapp", "Bredvid den visas en knapp som ringer företagets telefonnummer."),
+    {
+      key: "showImage",
+      label: "Visa bilden i stället för filmen",
+      kind: "toggle",
+      hint: "Av: filmen spelas högst upp (bilden syns tills den startar). På: bara bilden nedan visas.",
+    },
     { key: "image", label: "Bild", kind: "image", imageUsage: "hero" },
   ],
   services: [

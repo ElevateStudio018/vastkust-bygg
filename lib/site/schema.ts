@@ -250,7 +250,16 @@ const sectionBase = {
 const labelItemSchema = z.object({ label: lineText });
 const factSchema = z.object({ label: lineText, value: lineText });
 
-const heroSection = z.object({ type: z.literal("hero"), ...sectionBase, heading: lineText, text: longText, image: imageSchema, button: linkSchema });
+const heroSection = z.object({
+  type: z.literal("hero"),
+  ...sectionBase,
+  heading: lineText,
+  text: longText,
+  image: imageSchema,
+  button: linkSchema,
+  /** Show the image instead of the film behind the heading. Left out means the film, as before. */
+  showImage: z.boolean().optional(),
+});
 const servicesSection = z.object({
   type: z.literal("services"),
   ...sectionBase,
