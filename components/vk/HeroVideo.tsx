@@ -48,10 +48,10 @@ export function HeroVideo() {
   const html =
     `<video class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback ` +
     `aria-hidden="true" tabindex="-1" poster="${withBasePath("/videos/hero-poster.webp?v=2")}">` +
-    `<source src="${withBasePath("/videos/hero-720.mp4?v=2")}" type="video/mp4" media="(max-width: 900px)">` +
-    `<source src="${withBasePath("/videos/hero-720.webm?v=2")}" type="video/webm" media="(max-width: 900px)">` +
-    `<source src="${withBasePath("/videos/hero-1080.mp4?v=2")}" type="video/mp4">` +
-    `<source src="${withBasePath("/videos/hero-1080.webm?v=2")}" type="video/webm">` +
+    `<source src="${withBasePath("/videos/hero-720.mp4?v=3")}" type="video/mp4" media="(max-width: 900px)">` +
+    `<source src="${withBasePath("/videos/hero-720.webm?v=3")}" type="video/webm" media="(max-width: 900px)">` +
+    `<source src="${withBasePath("/videos/hero-1080.mp4?v=3")}" type="video/mp4">` +
+    `<source src="${withBasePath("/videos/hero-1080.webm?v=3")}" type="video/webm">` +
     `</video>`;
   return <div ref={box} className="hero-video-box" dangerouslySetInnerHTML={{ __html: html }} />;
 }
